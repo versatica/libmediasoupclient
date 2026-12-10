@@ -16,6 +16,6 @@
         "normalize-compile-commands": "node scripts/clang-scripts.mjs normalize-compile-commands"
     },
     "devDependencies": {
-        "glob": "^10.3.10"
+        "glob": "^15.0.3"
     }
 }
